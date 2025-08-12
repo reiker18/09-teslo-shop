@@ -1,1 +1,26 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+@plugin "daisyui"{
+  themes: light --default, dark --prefersdark, night;
+}
+@theme{
+  --font-monserrat: "MontserratAlternates-Medium", "sans-serif";
+
+  --animate-fadeIn: fadeIn 0.3s ease-in-out;
+
+  @keyframes fadIn{
+    /* al inicio de la animacion */
+    0% {
+      opacity: 0;
+    }
+    /* al final de la animacion */
+    100%{
+      opacity: 1;
+    }
+  }
+}
+@font-face{
+  font-family: MontserratAlternates-Medium;
+  src: url("/assets/fonts/montserrat_alternates/MontserratAlternates-Medium.ttf")
+    format("truetype");
+}
